@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:PANDEESWARAN N** |  | **Reg. No.:212224230191** |  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:15/11/2026** | | **Batch / Section:AIDS** | |
 
 ---
 
